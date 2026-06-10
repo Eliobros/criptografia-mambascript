@@ -1,0 +1,14 @@
+{
+  "nome": "criptografia",
+  "versao": "1.0.0",
+  "descricao": "Funções de criptografia e hash para MambaScript",
+  "autor": "eliobros",
+  "principal": "index.ms",
+  "palavrasChave": ["criptografia", "hash", "bcrypt", "segurança", "senha"],
+  "licenca": "MIT",
+  "dependencias": {},
+  "mamba": {
+    "minVersion": "1.5.0",
+    "tipo": "module"
+  }
+}
